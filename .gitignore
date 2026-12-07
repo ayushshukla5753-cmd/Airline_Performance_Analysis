@@ -1,0 +1,16 @@
+# Data files (too large for GitHub)
+data/raw/*.csv
+data/processed/*.csv
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Operating system and editor
+.DS_Store
+Thumbs.db
+.vscode/
